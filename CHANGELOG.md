@@ -12,4 +12,4 @@
 
 ### 新增
 
-- 仓库初始化：README、CHANGELOG 与许可
+- 迁入算家云一键 CLI（`src/suanjiayun`）：login / areas / nodes / images / up / down / list，接口逆向自容器中心前端并实证；README 目录同步
