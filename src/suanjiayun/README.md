@@ -59,5 +59,5 @@ python3 src/suanjiayun/suanjiayun.py down <instance-id>
 
 - 首创建验证码：见上，人工过一次即可。
 - 5090（西南E区）当前节点全满时 `nodes` 会列出但 `create` 报「没有空闲」——换区域或等释放。
-- 4090 24G 跑 H3 上限 10 秒视频（见 `data/library/default/minimax-h3-local-speed.md`）。
+- 4090 24G 跑 H3 上限 10 秒视频（见领域仓 `data/library/default/minimax-h3-local-speed.md`）。
 - 实例关机 7 天自动释放；CLI 只负责关机停钱，备份走项目网盘。
